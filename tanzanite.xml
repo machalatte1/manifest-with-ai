@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- GANTI nilai REVISI di bawah dengan branch yang benar.
+       Cek dengan: git ls-remote --heads https://github.com/nathanzerogarage/<nama-repo> -->
+  <remote name="nathan" fetch="https://github.com/nathanzerogarage" />
+
+  <!-- Device tree Redmi Note 14 4G -->
+  <project path="device/xiaomi/tanzanite"
+           name="android_device_xiaomi_tanzanite"
+           remote="nathan"
+           revision="REVISI" />
+
+  <!-- Prebuilt kernel tree -->
+  <project path="device/xiaomi/tanzanite-kernel"
+           name="android_device_xiaomi_tanzanite-kernel"
+           remote="nathan"
+           revision="REVISI" />
+
+  <!-- Vendor blobs (repo ini ada di akun nathanzerogarage, tapi cek branch-nya) -->
+  <project path="vendor/xiaomi/tanzanite"
+           name="proprietary_vendor_xiaomi_tanzanite"
+           remote="nathan"
+           revision="REVISI" />
+</manifest>
